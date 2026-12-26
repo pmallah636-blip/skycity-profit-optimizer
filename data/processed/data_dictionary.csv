@@ -1,0 +1,22 @@
+field,description,origin
+RestaurantID,Branch identifier,raw
+RestaurantName,Brand name (several branches per brand),raw
+CuisineType,Cuisine category,raw
+Segment,"Business model (Cafe, QSR, Full-service, Ghost kitchen)",raw
+Subregion,Auckland subregion,raw
+GrowthFactor,Month-over-month demand multiplier,raw
+AOV,Average order value ($),raw
+MonthlyOrders,Orders across all channels,raw
+InStoreShare,NOMINAL in-store share published in source (not the realised share),raw
+UE_share / DD_share / SD_share,Share of DELIVERY orders per channel (rounded in source),raw
+in_share,Realised in-store share of all orders = InStoreOrders / MonthlyOrders,derived
+ue_share / dd_share / sd_share,Realised delivery-mix shares from order counts,derived
+TotalRevenue,Sum of the four channel revenues,derived
+TotalNetProfit,Sum of the four channel net profits,derived
+NetProfitPerOrder,TotalNetProfit / MonthlyOrders,derived
+NetMargin,TotalNetProfit / TotalRevenue,derived
+<Channel>Margin,Channel net profit / channel revenue,derived
+ProfitStatus,Profitable / Break-even (|margin|<1%) / Loss-making,derived
+MarginOutlier,NetMargin outside 1.5 x IQR fences (flag only),derived
+MarginExtreme,NetMargin outside 3 x IQR fences (flag only),derived
+AggregatorLossMaking,CommissionRate > 1 - COGSRate - OPEXRate (aggregator orders lose money),derived

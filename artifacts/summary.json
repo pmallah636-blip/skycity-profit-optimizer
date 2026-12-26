@@ -1,0 +1,22 @@
+{
+  "best_models": {
+    "DoorDashNetProfit": "XGBoost",
+    "InStoreNetProfit": "XGBoost",
+    "NetProfitPerOrder": "XGBoost",
+    "SelfDeliveryNetProfit": "XGBoost",
+    "TotalNetProfit": "XGBoost",
+    "UberEatsNetProfit": "XGBoost"
+  },
+  "conformal_q": 0.014479308170100028,
+  "oof_band_coverage": 0.9009433962264151,
+  "validation_max_abs_errors": {
+    "orders_sum": 0.0,
+    "revenue_eq_orders_x_AOV": 7.275957614183426e-12,
+    "instore_profit": 0.0049983847573003,
+    "ue_profit": 0.004999445021439897,
+    "dd_profit": 0.004999175858301896,
+    "sd_profit": 0.004997399426883931,
+    "sd_cost": 4.547473508864641e-13
+  },
+  "robustness_median_error_pct": 15.118787055716062
+}

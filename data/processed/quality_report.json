@@ -1,0 +1,108 @@
+{
+  "rows_raw": 1696,
+  "columns_raw": 30,
+  "missing_cells": 0,
+  "duplicate_rows": 0,
+  "duplicate_ids": 0,
+  "range_checks": {
+    "GrowthFactor": {
+      "min": 0.99,
+      "max": 1.05,
+      "spec": [
+        0.99,
+        1.05
+      ],
+      "pass": true
+    },
+    "AOV": {
+      "min": 29.79,
+      "max": 47.23,
+      "spec": [
+        29.79,
+        47.23
+      ],
+      "pass": true
+    },
+    "COGSRate": {
+      "min": 0.200368717927486,
+      "max": 0.399825813563075,
+      "spec": [
+        0.2,
+        0.4
+      ],
+      "pass": true
+    },
+    "OPEXRate": {
+      "min": 0.200301467615645,
+      "max": 0.549688297254033,
+      "spec": [
+        0.2,
+        0.55
+      ],
+      "pass": true
+    },
+    "DeliveryRadiusKM": {
+      "min": 3.0,
+      "max": 18.0,
+      "spec": [
+        3,
+        18
+      ],
+      "pass": true
+    },
+    "DeliveryCostPerOrder": {
+      "min": 0.89,
+      "max": 5.31,
+      "spec": [
+        0.89,
+        5.31
+      ],
+      "pass": true
+    }
+  },
+  "commission_range": [
+    0.27,
+    0.33
+  ],
+  "identity_max_abs_error": {
+    "orders_sum": 0.0,
+    "revenue_eq_orders_x_AOV": 7.275957614183426e-12,
+    "instore_profit": 0.0049983847573003,
+    "ue_profit": 0.004999445021439897,
+    "dd_profit": 0.004999175858301896,
+    "sd_profit": 0.004997399426883931,
+    "sd_cost": 4.547473508864641e-13
+  },
+  "identities_pass": true,
+  "inconsistent_nominal_instore_share": {
+    "mean_nominal": 0.22565448113207545,
+    "mean_realised": 0.1752386408449234,
+    "note": "Published InStoreShare overstates the realised order share; models use realised shares."
+  },
+  "outliers": {
+    "margin_iqr_1.5": 0,
+    "margin_iqr_3.0": 0,
+    "fences_1.5": [
+      -0.2545669139801783,
+      0.4511573153057621
+    ],
+    "fences_3.0": [
+      -0.5192134999624058,
+      0.7158039012879897
+    ],
+    "policy": "Flagged, not removed: they are real economics (thin-margin full-service branches), not data errors."
+  },
+  "profit_status": {
+    "Profitable": 1272,
+    "Loss-making": 396,
+    "Break-even": 28
+  },
+  "rows_clean": 1696,
+  "columns_clean": 46,
+  "categories": {
+    "CuisineType": 8,
+    "Segment": 4,
+    "Subregion": 4,
+    "RestaurantName": 256
+  }
+}
